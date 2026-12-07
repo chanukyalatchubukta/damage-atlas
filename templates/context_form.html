@@ -1,0 +1,16 @@
+<article class="scene-assessment" id="scene-assessment">
+  <h2>Assess a building in a scene</h2>
+  <p class="sub">Upload the original overhead image and draw a box around one building. The model uses the marked footprint and its surroundings.</p>
+  <form id="scene-form">
+    <div class="columns"><div><label for="scene-file">Post-disaster scene</label><input type="file" id="scene-file" accept="image/jpeg,image/png,image/webp"></div>
+    <div><label for="scene-hazard">Hazard type</label><select id="scene-hazard">{% for h in scene_hazards %}<option>{{h}}</option>{% endfor %}</select></div></div>
+    <label for="scene-incident">Incident name</label><input id="scene-incident" maxlength="100" placeholder="e.g. Tornado survey">
+    <div id="scene-editor" hidden><canvas id="scene-canvas" aria-label="Building selection on uploaded scene"></canvas>
+    <details><summary>Set bounding box in pixels</summary>
+      <div class="scene-coordinates">{% for coord in ['Left','Top','Right','Bottom'] %}<label>{{coord}}<input type="number" step="any" id="coord-{{coord|lower}}"></label>{% endfor %}</div>
+    </details></div>
+    <button type="submit" class="primary">Assess marked building</button>
+    <button type="button" class="secondary" id="scene-demo">Load sample scene</button>
+    <p id="scene-message" role="status"></p>
+  </form>
+</article>

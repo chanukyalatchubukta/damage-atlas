@@ -1,0 +1,38 @@
+[
+  {
+    "file": "destroyed.jpg",
+    "event": "hurricane-florence",
+    "scene": "hurricane-florence_00000133",
+    "building": "5f16e4fc-5d74-4479-8b18-cca269daa894",
+    "reference": "destroyed",
+    "prediction": "no-damage",
+    "score": "0.41853049122965014"
+  },
+  {
+    "file": "major-damage.jpg",
+    "event": "hurricane-florence",
+    "scene": "hurricane-florence_00000082",
+    "building": "5c9d22b1-c080-4388-8ec1-134065a1d9b6",
+    "reference": "major-damage",
+    "prediction": "no-damage",
+    "score": "0.6390808629289361"
+  },
+  {
+    "file": "minor-damage.jpg",
+    "event": "hurricane-florence",
+    "scene": "hurricane-florence_00000228",
+    "building": "bef46f70-8ae9-4db6-9652-949bbba35679",
+    "reference": "minor-damage",
+    "prediction": "no-damage",
+    "score": "0.85169191553984"
+  },
+  {
+    "file": "no-damage.jpg",
+    "event": "hurricane-florence",
+    "scene": "hurricane-florence_00000013",
+    "building": "0328bc5e-61ff-400a-932f-7f44b0eef9a7",
+    "reference": "no-damage",
+    "prediction": "no-damage",
+    "score": "0.6037638443847022"
+  }
+]

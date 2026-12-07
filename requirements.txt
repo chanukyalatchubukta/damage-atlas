@@ -1,0 +1,6 @@
+Flask==3.1.1
+numpy==2.3.2
+onnxruntime==1.32.0
+Pillow==11.3.0
+waitress==3.0.2
+psycopg[binary]==3.2.13

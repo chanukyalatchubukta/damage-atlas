@@ -1,0 +1,14 @@
+<article>
+  <h2>Compare before and after</h2>
+  <p class="sub">Upload aligned crops of the same building. Use the slider to inspect changes. The damage estimate uses the after image.</p>
+  <form id="paired-form">
+    <label for="paired-incident">Incident name</label><input id="paired-incident" maxlength="100" placeholder="e.g. Tornado survey">
+    <label for="pair-hazard">Hazard type</label><select id="pair-hazard">{% for h in hazards %}<option>{{h}}</option>{% endfor %}</select><div class="columns">
+      <div><label for="paired-before">Before the disaster</label><input type="file" id="paired-before" accept="image/jpeg,image/png,image/webp"></div>
+      <div><label for="paired-after">After the disaster</label><input type="file" id="paired-after" accept="image/jpeg,image/png,image/webp"></div>
+    </div>
+    <button type="submit" class="primary">Assess image pair</button>
+    <button type="button" class="secondary" id="paired-demo">Try a sample pair</button>
+    <p role="status" id="paired-message"></p>
+  </form>
+</article>

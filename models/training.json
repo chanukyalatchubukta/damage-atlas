@@ -1,0 +1,58 @@
+{
+  "train_buildings": 34560,
+  "validation_buildings": 4668,
+  "train_scenes": 623,
+  "validation_scenes": 89,
+  "events": [
+    "guatemala-volcano",
+    "hurricane-harvey",
+    "hurricane-matthew",
+    "hurricane-michael",
+    "mexico-earthquake",
+    "midwest-flooding",
+    "palu-tsunami",
+    "socal-fire"
+  ],
+  "trace": [
+    {
+      "epoch": 1,
+      "accuracy": 0.7832047986289632,
+      "macro_f1": 0.5648075558015591
+    },
+    {
+      "epoch": 2,
+      "accuracy": 0.7902742073693231,
+      "macro_f1": 0.590753824685089
+    },
+    {
+      "epoch": 3,
+      "accuracy": 0.7971293916023993,
+      "macro_f1": 0.6029695002693457
+    },
+    {
+      "epoch": 4,
+      "accuracy": 0.7866323907455013,
+      "macro_f1": 0.5987435134975372
+    },
+    {
+      "epoch": 5,
+      "accuracy": 0.7892030848329049,
+      "macro_f1": 0.5831214892139748
+    },
+    {
+      "epoch": 6,
+      "accuracy": 0.7855612682090831,
+      "macro_f1": 0.5773817762539547
+    },
+    {
+      "epoch": 7,
+      "accuracy": 0.7894173093401885,
+      "macro_f1": 0.5922987225126997
+    },
+    {
+      "epoch": 8,
+      "accuracy": 0.7774207369323051,
+      "macro_f1": 0.5762987449307344
+    }
+  ]
+}

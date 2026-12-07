@@ -1,0 +1,116 @@
+{
+  "architecture": "ResNet-18",
+  "labels": [
+    "no-damage",
+    "minor-damage",
+    "major-damage",
+    "destroyed"
+  ],
+  "accuracy": 0.7294324681038276,
+  "correct": 1658,
+  "macro_f1": 0.42521894589300857,
+  "target": 0.8,
+  "test_count": 2273,
+  "train_count": 34560,
+  "validation_count": 4668,
+  "train_events": [
+    "guatemala-volcano",
+    "hurricane-harvey",
+    "hurricane-matthew",
+    "hurricane-michael",
+    "mexico-earthquake",
+    "midwest-flooding",
+    "palu-tsunami",
+    "socal-fire"
+  ],
+  "test_events": [
+    "hurricane-florence",
+    "santa-rosa-wildfire"
+  ],
+  "train_scenes": 623,
+  "test_scenes": 66,
+  "confusion": [
+    [
+      1417,
+      134,
+      238,
+      32
+    ],
+    [
+      26,
+      2,
+      1,
+      1
+    ],
+    [
+      114,
+      3,
+      4,
+      5
+    ],
+    [
+      27,
+      12,
+      22,
+      235
+    ]
+  ],
+  "classes": {
+    "no-damage": {
+      "precision": 0.8945707070707071,
+      "recall": 0.7781438769906645,
+      "f1-score": 0.8323054331864904,
+      "support": 1821.0
+    },
+    "minor-damage": {
+      "precision": 0.013245033112582781,
+      "recall": 0.06666666666666667,
+      "f1-score": 0.022099447513812154,
+      "support": 30.0
+    },
+    "major-damage": {
+      "precision": 0.01509433962264151,
+      "recall": 0.031746031746031744,
+      "f1-score": 0.020460358056265986,
+      "support": 126.0
+    },
+    "destroyed": {
+      "precision": 0.8608058608058609,
+      "recall": 0.793918918918919,
+      "f1-score": 0.8260105448154658,
+      "support": 296.0
+    },
+    "accuracy": 0.7294324681038276,
+    "macro avg": {
+      "precision": 0.44592898515294804,
+      "recall": 0.4176188735805705,
+      "f1-score": 0.42521894589300857,
+      "support": 2273.0
+    },
+    "weighted avg": {
+      "precision": 0.8297892785570271,
+      "recall": 0.7294324681038276,
+      "f1-score": 0.7757889589258604,
+      "support": 2273.0
+    }
+  },
+  "majority_baseline": 0.8011438627364716,
+  "model_id": "f741842ce2bf",
+  "by_event": {
+    "hurricane-florence": {
+      "count": 596,
+      "accuracy": 0.7013422818791947
+    },
+    "santa-rosa-wildfire": {
+      "count": 1677,
+      "accuracy": 0.7394156231365534
+    }
+  },
+  "review_policy": {
+    "threshold": 0.75,
+    "queued": 1523,
+    "total": 2273,
+    "severe_queued": 359,
+    "severe_total": 422
+  }
+}

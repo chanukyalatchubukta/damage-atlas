@@ -1,0 +1,12 @@
+services:
+  atlas:
+    build: .
+    ports:
+      - "127.0.0.1:8742:8742"
+    volumes:
+      - assessments:/app/data
+    restart: unless-stopped
+volumes:
+  assessments:
+
+

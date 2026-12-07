@@ -1,0 +1,20 @@
+DAMAGE ATLAS | SAMPLE IMAGERY
+
+Open http://127.0.0.1:8742 and extract this pack before uploading.
+
+MARK A BUILDING
+Choose a PNG from scenes and select its hazard. Open Set bounding box in pixels and enter left, top, right, bottom. Then choose Assess marked building.
+scenes\sunda-tsunami_00000002.png | Tsunami | 937.0397, 536.2464, 965.9585, 552.8551
+scenes\woolsey-fire_00000017.png | Wildfire | 305.0683, 938.3982, 342.606, 975.3555
+
+COMPARE DATES
+Upload a matching before and after from pairs. Choose Tornado for Joplin or Flood for Nepal. Submit the pair and move the slider. The after image supplies the severity prediction.
+
+BATCH UPLOADS
+Select Hurricane and upload all four JPGs from crops. Open Details for each building. Save a review, filter Reviewed in the log, and export the CSV.
+
+EXPECTED RESULTS
+sample-results.csv lists human reference labels separately from actual application predictions. Test images include real model mistakes. Use the specified hazard and box to reproduce each result.
+
+SOURCE
+xBD building annotations (Gupta et al.) and Maxar Open Data imagery. Crops and corresponding scenes are supplied for non-commercial demonstration under the xView2 data terms. https://xview2.org/terms

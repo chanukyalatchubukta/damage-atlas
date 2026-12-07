@@ -1,0 +1,9 @@
+after_or_scene,before,event,building_id,hazard,box_left_top_right_bottom,xBD_reference,app_prediction,model_score
+crops\destroyed.jpg,,hurricane-florence,5f16e4fc-5d74-4479-8b18-cca269daa894,Hurricane,,destroyed,no-damage,0.55684
+crops\major-damage.jpg,,hurricane-florence,5c9d22b1-c080-4388-8ec1-134065a1d9b6,Hurricane,,major-damage,no-damage,0.60551
+crops\minor-damage.jpg,,hurricane-florence,bef46f70-8ae9-4db6-9652-949bbba35679,Hurricane,,minor-damage,no-damage,0.86366
+crops\no-damage.jpg,,hurricane-florence,0328bc5e-61ff-400a-932f-7f44b0eef9a7,Hurricane,,no-damage,no-damage,0.68805
+scenes\sunda-tsunami_00000002.png,,sunda-tsunami,970b20d1-2a16-435e-9eea-6de3533d2dc8,Tsunami,"[937.0397090943596, 536.2463574329644, 965.9585257890859, 552.8551372926993]",no-damage,no-damage,0.49833
+scenes\woolsey-fire_00000017.png,,woolsey-fire,2037b1a0-cd93-4f3e-9447-dff564b29918,Wildfire,"[305.0683023122475, 938.3982263997104, 342.606026041873, 975.3554698621206]",destroyed,destroyed,0.9749
+pairs\joplin-after.png,pairs\joplin-before.png,joplin-tornado,42db9a1f-9574-4e3a-8280-f33dba108fd0,Tornado,,minor-damage,no-damage,0.54049
+pairs\nepal-after.png,pairs\nepal-before.png,nepal-flooding,558c2773-7e05-42cc-95b6-2ea6f29f4981,Flood,,major-damage,no-damage,0.88374
